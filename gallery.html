@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+
+    <style>
+.Gallery{
+display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(460px, 2fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.Gallery img{
+  width: 500px;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  border-radius: 6px;  
+  transition: opacity 0.3s;
+ aspect-ratio: 1 / 1;
+}
+.Gallery img:hover{
+  cursor: pointer;
+  opacity: 0.3;
+  
+}
+
+h1{
+    color: rgb(66, 63, 63);
+    font-size: 2rem;
+    font-family: sans-serif;
+    text-align: center;
+}
+    </style>
+</head>
+<body>
+    
+     <h1>Explore Our  Gallery</h1>
+  <div class="Gallery">
+   
+        <img src="images/bg.jpg " alt="bg">
+        <img src="images/pic01.jpg " alt="">
+        <img src="images/pic02.jpeg " alt="">
+        <img src="images/pic03.jpg " alt="">
+        <img src="images/pic04.jpg " alt="">
+        <img src="images/pic06.jpeg " alt="">
+        <img src="images/pic07.jpg " alt="">
+        <img src="images/pic08.jpeg " alt="">
+        <img src="images/pic09.jpeg" alt="pic">
+        <img src="images/pic11.jpeg" alt="pic">
+
+       </div>
+</body>
+</html>
